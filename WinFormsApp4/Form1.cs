@@ -121,8 +121,15 @@ namespace WinFormsApp4
             double v_reci = cal_volumen(horas_calcul, vol_basu_recih);
             double v_bio = cal_volumen(horas_calcul, vol_basu_bioh);
 
-            MessageBox.Show($"Orgánico: {v_org:F2}\nInorgánico: {v_ino:F2}\nReciclable: {v_reci:F2}\nBiosanitario: {v_bio:F2}");
+            MessageBox.Show(
+                $"Orgánico: {v_org:F2}\nInorgánico: {v_ino:F2}\nReciclable: {v_reci:F2}\nBiosanitario: {v_bio:F2}\n\n" +
+                $"Basura orgánica aprovechable: {(v_org / 1000) * den_organico * 0.6:F2} kg\n" +
+                $"Basura reciclable aprovechable: {(v_reci / 1000) * den_reci * 0.6:F2} kg",
+                "Cálculo completado",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
             aplicar_llenado(v_org, v_ino, v_reci, v_bio);
+
 
             button12.Enabled = true;
         }
@@ -293,6 +300,11 @@ namespace WinFormsApp4
         private void button13_Click(object sender, EventArgs e)
         {
             vaciar_contenedor();
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

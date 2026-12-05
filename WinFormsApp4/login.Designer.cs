@@ -63,9 +63,10 @@
             // button1
             // 
             button1.Anchor = AnchorStyles.Left | AnchorStyles.Right;
-            button1.Location = new Point(192, 224);
+            button1.Font = new Font("Microsoft Sans Serif", 13F);
+            button1.Location = new Point(192, 217);
             button1.Name = "button1";
-            button1.Size = new Size(418, 33);
+            button1.Size = new Size(418, 40);
             button1.TabIndex = 2;
             button1.Text = "INGRESAR";
             button1.TextImageRelation = TextImageRelation.TextAboveImage;
@@ -100,22 +101,22 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 11F);
+            label3.Font = new Font("Microsoft Sans Serif", 15F);
             label3.Location = new Point(192, 64);
             label3.Name = "label3";
-            label3.Size = new Size(62, 20);
+            label3.Size = new Size(102, 25);
             label3.TabIndex = 5;
-            label3.Text = "Usuario:";
+            label3.Text = "USUARIO";
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 11F);
+            label4.Font = new Font("Microsoft Sans Serif", 15F);
             label4.Location = new Point(192, 132);
             label4.Name = "label4";
-            label4.Size = new Size(86, 20);
+            label4.Size = new Size(152, 25);
             label4.TabIndex = 6;
-            label4.Text = "Contraseña:";
+            label4.Text = "CONTRASEÑA";
             // 
             // label5
             // 
@@ -142,6 +143,7 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(800, 297);
             panel1.TabIndex = 8;
+            panel1.Paint += panel1_Paint;
             // 
             // label7
             // 

@@ -77,7 +77,7 @@
             pictureBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             pictureBox1.BorderStyle = BorderStyle.FixedSingle;
             pictureBox1.Cursor = Cursors.Cross;
-            pictureBox1.Location = new Point(279, 0);
+            pictureBox1.Location = new Point(275, 0);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(639, 438);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -88,9 +88,10 @@
             // button8
             // 
             button8.BackColor = Color.DarkOrange;
-            button8.Location = new Point(22, 168);
+            button8.Font = new Font("Microsoft Sans Serif", 10F);
+            button8.Location = new Point(8, 168);
             button8.Name = "button8";
-            button8.Size = new Size(207, 23);
+            button8.Size = new Size(235, 30);
             button8.TabIndex = 22;
             button8.Text = "Añadir punto de salida de la plaza";
             button8.UseVisualStyleBackColor = false;
@@ -99,10 +100,11 @@
             // button7
             // 
             button7.BackColor = Color.Aqua;
+            button7.Font = new Font("Microsoft Sans Serif", 10F);
             button7.ForeColor = Color.Black;
-            button7.Location = new Point(22, 139);
+            button7.Location = new Point(6, 139);
             button7.Name = "button7";
-            button7.Size = new Size(207, 23);
+            button7.Size = new Size(235, 23);
             button7.TabIndex = 21;
             button7.Text = "Añadir punto de entrada a la plaza";
             button7.UseVisualStyleBackColor = false;
@@ -122,17 +124,19 @@
             // button6
             // 
             button6.Enabled = false;
-            button6.Location = new Point(4, 286);
+            button6.Font = new Font("Microsoft Sans Serif", 10F);
+            button6.Location = new Point(6, 302);
             button6.Name = "button6";
-            button6.Size = new Size(254, 22);
+            button6.Size = new Size(249, 22);
             button6.TabIndex = 8;
-            button6.Text = "CALCULO Y LLENADO DE CONTENEDORES";
+            button6.Text = "CALCULO Y LLENADO";
             button6.UseVisualStyleBackColor = true;
             button6.Click += button6_Click;
             // 
             // button5
             // 
             button5.BackColor = Color.White;
+            button5.Font = new Font("Microsoft Sans Serif", 10F);
             button5.Location = new Point(3, 107);
             button5.Name = "button5";
             button5.Size = new Size(110, 24);
@@ -144,10 +148,11 @@
             // button4
             // 
             button4.BackColor = SystemColors.ActiveCaptionText;
+            button4.Font = new Font("Microsoft Sans Serif", 10F);
             button4.ForeColor = Color.White;
-            button4.Location = new Point(119, 110);
+            button4.Location = new Point(119, 107);
             button4.Name = "button4";
-            button4.Size = new Size(110, 23);
+            button4.Size = new Size(110, 26);
             button4.TabIndex = 6;
             button4.Text = "Negro";
             button4.UseVisualStyleBackColor = false;
@@ -156,6 +161,7 @@
             // button3
             // 
             button3.BackColor = Color.FromArgb(255, 192, 192);
+            button3.Font = new Font("Microsoft Sans Serif", 10F);
             button3.Location = new Point(119, 78);
             button3.Name = "button3";
             button3.Size = new Size(110, 26);
@@ -167,6 +173,7 @@
             // button2
             // 
             button2.BackColor = Color.FromArgb(128, 255, 128);
+            button2.Font = new Font("Microsoft Sans Serif", 10F);
             button2.ForeColor = Color.Black;
             button2.Location = new Point(3, 78);
             button2.Name = "button2";
@@ -198,11 +205,12 @@
             // 
             // button1
             // 
-            button1.Location = new Point(55, 9);
+            button1.Font = new Font("Microsoft Sans Serif", 10F);
+            button1.Location = new Point(46, 9);
             button1.Name = "button1";
-            button1.Size = new Size(121, 33);
+            button1.Size = new Size(149, 33);
             button1.TabIndex = 0;
-            button1.Text = "Cargar Imagen";
+            button1.Text = "CARGAR IMAGEN";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
@@ -219,6 +227,7 @@
             // 
             // tabPage1
             // 
+            tabPage1.BackColor = Color.Transparent;
             tabPage1.Controls.Add(button13);
             tabPage1.Controls.Add(button12);
             tabPage1.Controls.Add(button11);
@@ -240,12 +249,12 @@
             tabPage1.Size = new Size(265, 422);
             tabPage1.TabIndex = 0;
             tabPage1.Text = "Contenedores y calculo";
-            tabPage1.UseVisualStyleBackColor = true;
             tabPage1.Click += tabPage1_Click;
             // 
             // button13
             // 
-            button13.Location = new Point(3, 365);
+            button13.Font = new Font("Microsoft Sans Serif", 10F);
+            button13.Location = new Point(5, 383);
             button13.Name = "button13";
             button13.Size = new Size(254, 22);
             button13.TabIndex = 26;
@@ -255,9 +264,11 @@
             // 
             // button12
             // 
-            button12.Location = new Point(3, 258);
+            button12.FlatAppearance.BorderSize = 2;
+            button12.Font = new Font("Microsoft Sans Serif", 10F);
+            button12.Location = new Point(6, 261);
             button12.Name = "button12";
-            button12.Size = new Size(254, 22);
+            button12.Size = new Size(254, 25);
             button12.TabIndex = 25;
             button12.Text = "TRAZAR RUTA";
             button12.UseVisualStyleBackColor = true;
@@ -265,7 +276,8 @@
             // 
             // button11
             // 
-            button11.Location = new Point(4, 220);
+            button11.Font = new Font("Microsoft Sans Serif", 10F);
+            button11.Location = new Point(6, 220);
             button11.Name = "button11";
             button11.Size = new Size(254, 22);
             button11.TabIndex = 24;
@@ -275,7 +287,8 @@
             // 
             // button9
             // 
-            button9.Location = new Point(5, 314);
+            button9.Font = new Font("Microsoft Sans Serif", 10F);
+            button9.Location = new Point(5, 343);
             button9.Name = "button9";
             button9.Size = new Size(254, 22);
             button9.TabIndex = 23;
@@ -315,7 +328,7 @@
             // 
             // textBox8
             // 
-            textBox8.Location = new Point(108, 361);
+            textBox8.Location = new Point(128, 362);
             textBox8.Name = "textBox8";
             textBox8.Size = new Size(100, 23);
             textBox8.TabIndex = 22;
@@ -324,25 +337,27 @@
             // 
             label15.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label15.AutoSize = true;
-            label15.Location = new Point(13, 364);
+            label15.Font = new Font("Microsoft Sans Serif", 10F);
+            label15.Location = new Point(6, 364);
             label15.Name = "label15";
-            label15.Size = new Size(89, 15);
+            label15.Size = new Size(109, 17);
             label15.TabIndex = 21;
             label15.Text = "horas a calcular";
             // 
             // button10
             // 
+            button10.Font = new Font("Microsoft Sans Serif", 10F);
             button10.Location = new Point(71, 396);
             button10.Name = "button10";
-            button10.Size = new Size(75, 23);
+            button10.Size = new Size(87, 23);
             button10.TabIndex = 20;
-            button10.Text = "guardar";
+            button10.Text = "GUARDAR";
             button10.UseVisualStyleBackColor = true;
             button10.Click += button10_Click;
             // 
             // textBox7
             // 
-            textBox7.Location = new Point(85, 308);
+            textBox7.Location = new Point(128, 311);
             textBox7.Name = "textBox7";
             textBox7.Size = new Size(100, 23);
             textBox7.TabIndex = 18;
@@ -359,7 +374,7 @@
             // 
             // textBox4
             // 
-            textBox4.Location = new Point(84, 267);
+            textBox4.Location = new Point(128, 268);
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(100, 23);
             textBox4.TabIndex = 16;
@@ -368,16 +383,17 @@
             // 
             label10.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label10.AutoSize = true;
+            label10.Font = new Font("Microsoft Sans Serif", 10F);
             label10.Location = new Point(4, 270);
             label10.Name = "label10";
-            label10.Size = new Size(60, 15);
+            label10.Size = new Size(72, 17);
             label10.TabIndex = 15;
             label10.Text = "reciclable ";
             label10.Click += label10_Click;
             // 
             // textBox5
             // 
-            textBox5.Location = new Point(84, 229);
+            textBox5.Location = new Point(128, 229);
             textBox5.Name = "textBox5";
             textBox5.Size = new Size(100, 23);
             textBox5.TabIndex = 14;
@@ -386,15 +402,16 @@
             // 
             label11.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label11.AutoSize = true;
+            label11.Font = new Font("Microsoft Sans Serif", 10F);
             label11.Location = new Point(4, 229);
             label11.Name = "label11";
-            label11.Size = new Size(64, 15);
+            label11.Size = new Size(74, 17);
             label11.TabIndex = 13;
             label11.Text = "inorganico";
             // 
             // textBox6
             // 
-            textBox6.Location = new Point(84, 188);
+            textBox6.Location = new Point(128, 188);
             textBox6.Name = "textBox6";
             textBox6.Size = new Size(100, 23);
             textBox6.TabIndex = 12;
@@ -403,9 +420,10 @@
             // 
             label12.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label12.AutoSize = true;
+            label12.Font = new Font("Microsoft Sans Serif", 10F);
             label12.Location = new Point(4, 188);
             label12.Name = "label12";
-            label12.Size = new Size(54, 15);
+            label12.Size = new Size(63, 17);
             label12.TabIndex = 11;
             label12.Text = "organico";
             // 
@@ -413,15 +431,16 @@
             // 
             label13.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label13.AutoSize = true;
-            label13.Location = new Point(34, 161);
+            label13.Font = new Font("Microsoft Sans Serif", 10F);
+            label13.Location = new Point(16, 158);
             label13.Name = "label13";
-            label13.Size = new Size(205, 15);
+            label13.Size = new Size(243, 17);
             label13.TabIndex = 10;
             label13.Text = "densidad promedio de residuos (kg/l)";
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(88, 120);
+            textBox3.Location = new Point(117, 120);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(100, 23);
             textBox3.TabIndex = 9;
@@ -430,15 +449,16 @@
             // 
             label9.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label9.AutoSize = true;
+            label9.Font = new Font("Microsoft Sans Serif", 10F);
             label9.Location = new Point(8, 123);
             label9.Name = "label9";
-            label9.Size = new Size(74, 15);
+            label9.Size = new Size(97, 17);
             label9.TabIndex = 8;
-            label9.Text = "ancho (cm3)";
+            label9.Text = "ANCHO (cm3)";
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(88, 82);
+            textBox2.Location = new Point(117, 82);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(100, 23);
             textBox2.TabIndex = 7;
@@ -447,28 +467,31 @@
             // 
             label8.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label8.AutoSize = true;
+            label8.Font = new Font("Microsoft Sans Serif", 10F);
             label8.Location = new Point(8, 82);
             label8.Name = "label8";
-            label8.Size = new Size(71, 15);
+            label8.Size = new Size(97, 17);
             label8.TabIndex = 6;
-            label8.Text = "largo  (cm3)";
+            label8.Text = "LARGO (cm3)";
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(88, 41);
+            textBox1.Location = new Point(117, 39);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(100, 23);
             textBox1.TabIndex = 5;
+            textBox1.TextChanged += textBox1_TextChanged;
             // 
             // label7
             // 
             label7.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             label7.AutoSize = true;
+            label7.Font = new Font("Microsoft Sans Serif", 10F);
             label7.Location = new Point(8, 41);
             label7.Name = "label7";
-            label7.Size = new Size(61, 15);
+            label7.Size = new Size(103, 17);
             label7.TabIndex = 4;
-            label7.Text = "alto (cm3)";
+            label7.Text = "ALTURA (cm3)";
             // 
             // label3
             // 
